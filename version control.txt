@@ -1,3 +1,3 @@
 Version control is basically just a way to keep track of all the changes that you make to your files over time. It's like you using a save button to save your files but this time it has memory of every change you make. So, basically every time you make a change, you can save a version of your project. If something corrupts or you dont like anything you can go back to the earlier version easily.
 It actually helps a lot when working with different people in a group because everyone can work on the same project without accidently messing up someone else's work. You can also see who changed what and when, and even merge different changes together. It's like having a detailed history and backup of your project easily.
-This is written by Rao Faris Ali
+This is written by Rao Faris Ali from BS(AI) -3A
